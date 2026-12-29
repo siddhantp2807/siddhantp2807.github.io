@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-# description: 
+# description:
 nav: false
 published: false
 nav_order: 3

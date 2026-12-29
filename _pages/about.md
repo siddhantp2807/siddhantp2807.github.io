@@ -22,6 +22,7 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+
 I am a physicist who applies computational methods to biological problems.
 
 I currently work on generative and predictive models for antimicrobial peptides in Prof. Saugata Hazra's lab at IIT Roorkee, including [a latent-diffusion model and potency regressor](https://github.com/siddhantp2807/amp-challenge-2027) built for the [NeurIPS AMP Challenge](https://szczurek-lab.github.io/amp-challenge-website/). I also build structure-based pipelines (structure prediction, energy minimisation, docking) for $\beta$-lactamase targets. I am especially interested in interpretable models that connect protein sequence to properties like function, potency and toxicity. A secondary interest is small-molecule design using ML-based methods for drug discovery.

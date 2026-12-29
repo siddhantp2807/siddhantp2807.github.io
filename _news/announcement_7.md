@@ -6,4 +6,3 @@ related_posts: false
 ---
 
 Submitted writeup to the [**NeurIPS AMP Challenge**](https://szczurek-lab.github.io/amp-challenge-website/).
-

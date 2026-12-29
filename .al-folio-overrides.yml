@@ -6,5 +6,5 @@ overrides:
     gem_version: 1.0.15
     upstream_path: _includes/footer.liquid
     upstream_sha256: 65219faad5445eb4456649d77921acd07845875bbcad4fb8f33b12b3d52d96d2
-    local_sha256: bceb1ba4dfb6fae59a3ab70564f5057e6e7467f0f04b992c85737eb5e79b233d
-    acknowledged_at: '2026-10-07'
+    local_sha256: 7f8d6f410e17b212b6f80f4ab5423cbb458b895de94a73c2a48287165e410446
+    acknowledged_at: "2026-12-30"
