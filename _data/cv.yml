@@ -6,28 +6,29 @@ cv:
   social_networks:
     - network: GitHub
       username: siddhantp2807
+    - network: LinkedIn
+      username: siddhant-poudyal-3394381b2
 
   sections:
     Education:
-      - institution: Indian Institute of Science, Education and Research (IISER) Mohali
+      - institution: Indian Institute of Science Education and Research (IISER) Mohali
         location: Mohali, India
         url: https://www.iisermohali.ac.in/
         area: Physics
         studyType: Integrated BS-MS
         start_date: 2019-08
         end_date: 2024-06
-        score: "CPI: 8.00"
+        score: "CPI: 8.0/10"
         highlights:
-          - 'Gold Medal at iGEM Jamboree 2022 (iGEM Team: IISER Mohali)'
-          - DST-INSPIRE Scholar (2019-2024)
+          - "Thesis: Equivariant neural networks (Lorentz Group Network) for particle physics data"
 
     Publications:
       - title: A semantic-based community model for high-fidelity tuning of olfactory mixture distances
-        publisher: V. Satarifard, L. Sisson, Y. Han, ..., J. D. Mainland, P. Meyer, and the DREAM Olfactory Mixtures Prediction Consortium, including Siddhant Poudyal. PNAS
+        publisher: V. Satarifard, L. Sisson, Y. Han, et al., and the DREAM Olfactory Mixtures Prediction Consortium (Siddhant Poudyal - consortium member). PNAS
         date: 2026
         url: https://www.pnas.org/doi/abs/10.1073/pnas.2611057123
       - title: "PRISM: Physician Rules Integrated with Small large language Models for probable diagnoses associated with Abdominal Pain"
-        publisher: Gautam Ahuja, Ayush Agarwal, Hara Prasad Mishra, Samagra Agrawal, Rik Ganguly, Zonunmawia, Akshay Sharma, Vatsal Batra, Bableen Kaur, Siddhant Poudyal, and 10 more authors. NeurIPS 2025 Workshop on GenAI for Health
+        publisher: G. Ahuja, A. Agarwal, H. P. Mishra, et al. (incl. Siddhant Poudyal). NeurIPS 2025 Workshop on GenAI for Health
         date: 2025
         url: https://openreview.net/forum?id=c8QFEI1XBI
 
@@ -37,35 +38,34 @@ cv:
         start_date: 2026-07
         end_date:
         highlights:
-          - 'NeurIPS AMP Challenge submission: Implemented a generative design and ranking pipeline (VAE with conditional latent diffusion and a censoring-aware MIC ranker) for broad-spectrum antimicrobial peptides trained on a harmonized MIC dataset with CD-HIT homology-aware splits. <a href="https://github.com/siddhantp2807/amp-challenge-2027" target="_blank">Link to repository</a>'
-          - 'AMP/non-AMP classifier: Trained an XGBoost classifier on ProtBERT embeddings (reduced using PCA, with collinear biophysical features removed) using homology-aware splitting, reaching a test MCC of 0.87 on a 156-peptide dataset. <a href="https://github.com/rikmicrobio/IIMT-WORKSHOP-" target="_blank">Link to repository</a>'
+          - 'NeurIPS AMP Challenge submission: Implemented a conditional latent diffusion model in VAE latent space and an MIC ranker (Spearman ρ = 0.518) for broad-spectrum antimicrobial peptide design under property constraints, trained on a harmonised MIC dataset with CD-HIT homology-aware splits. <a href="https://github.com/siddhantp2807/amp-challenge-2027" target="_blank">Link to repository</a>'
+          - Currently developing a discrete flow matching framework with property guidance and predicted MIC-based ranking for *de novo* antimicrobial peptide design, using public AMP databases.
+          - "AMP/non-AMP classifier: Trained an XGBoost classifier on curated biophysical features and reduced ProtBERT embeddings, reaching a test MCC of 0.87 on a homology-aware test split."
+          - Developed an in-house structural biology pipeline integrating ColabFold/AlphaFold2, GROMACS, PyMOL and AutoDock Vina for structure modelling of β-lactamase sub-families, energy minimisation, figure generation and docking against 15 marketed drugs.
 
       - company: Ashoka University
         position: Project Research Scientist I, Augmented Health Systems Lab
         start_date: 2026-01
         end_date: 2026-07
         highlights:
-          - Deployed a custom data workflow to harmonize over 40 highly unstructured clinical, socio-economic, and lab-based IVF-EHR data fields via rule-based extraction and manual curation
-          - Developed an automated rule-based labeling and classification pipeline using 15+ lab parameters and EHR fields (Chief complaint, Past medical history, Family history, Current medication) to segment patients into clinical cohorts
+          - Deployed a custom workflow to harmonise over 40 unstructured IVF-EHR data fields using rule-based extraction.
+          - Implemented a rule-based classification pipeline using 15+ EHR fields to segment patients into clinical cohorts.
 
-      - company: Koita Centre of Digital Health - Ashoka University
+      - company: Koita Centre for Digital Health at Ashoka - Ashoka University
         position: Machine Learning Engineer, Augmented Health Systems Lab
         start_date: 2025-08
         end_date: 2025-12
         highlights:
-          - Built pipelines for docking and containerized deep learning models (DynamicBind, FlowDock, DiffDock) for Protein-Ligand docking and binding affinity prediction to identify candidate small-molecule inhibitors of the NS3 serine protease.
-          - Deployed LLM-augmented pipelines for clinical term extraction from over 70,000 unstructured clinical prescription notes.
-          - Implemented a semi-automated data pipeline to standardize unstructured EHR records (Chief complaint, Past medical history, Family history, Current medication) using OHDSI standardized vocabularies
-          - Worked with subject matter expert to develop a pipeline for Somatic Variant Calling with tumor-only and paired tumor-normal mode on 15 samples
+          - Built modular pipelines using AutoDock Vina and containerised deep learning models such as FlowDock, DynamicBind and DiffDock for protein-ligand docking and binding affinity prediction to screen 1,000+ candidate inhibitors of the NS3 serine protease.
+          - Deployed LLM-augmented pipelines for clinical term extraction for over 70,000 unstructured clinical prescription notes.
 
-      - company: Koita Centre of Digital Health - Ashoka University
+      - company: Koita Centre for Digital Health at Ashoka - Ashoka University
         position: Junior Machine Learning Engineer, Augmented Health Systems Lab
         start_date: 2024-07
         end_date: 2025-07
         highlights:
-          - Designed and implemented web-scraping pipelines to scrape Indian medication data (both prescription and over-the-counter drugs) from popular e-pharma websites
-          - Built a (semi-automated) workflow to map Indian medication data to OMOP at the Active Pharmaceutical Ingredient (API) Level.
-          - Used the now-interoperable Indian medication data to find gaps in Drug Codes at the national level (NRCeS CDCI). Also linked the standardized medication data to global databases such as PubChem and DrugBank.
+          - Built a semi-automated workflow to standardise 460,000+ Indian drug records, mapping 1,861/1,865 (99.8%) raw Active Pharmaceutical Ingredients (APIs) to OMOP Standard Concepts.
+          - Used the standardised Indian medication records to find gaps in NRCeS-CDCI, the Indian Drug Code. Linked OMOP API Standard Concepts to global databases, attaining 91% coverage in FDA GSRS and 81% in DrugBank.
 
     Projects:
       - name: Latent Diffusion over a Property-Agnostic VAE, with a Censoring-Aware Potency Ranker
@@ -85,17 +85,19 @@ cv:
 
     Talks:
       - label: "OHDSI India Symposium 2025"
-        details: 'Delivered a talk on a knowledge base specific to Indian medications and structured extraction using LLMs (<a href="/assets/slides/OHDSI-India-Lightning-talk-initial.pdf" target="_blank">slides</a>)'
+        details: 'Delivered lightning talk on Leveraging LLMs and a Common Data Model to Unlock Real World Evidence from Unstructured EHR Data in India (<a href="/assets/slides/OHDSI-India-Lightning-talk-initial.pdf" target="_blank">slides</a>)'
 
     Posters:
+      - label: "International Conference on Contemporary Antimicrobial Research 2026"
+        details: "Poster presentation on AI-Driven De Novo Design of Antimicrobial Peptides through Deep Generative Modelling and Molecular Simulations"
       - label: "Ashoka 2nd Centres Expo 2025"
-        details: 'Poster presentation of an India-specific medication knowledge base and clinical term extraction pipeline (<a href="/assets/pdf/ashoka-centres-expo-2025-poster.pdf" target="_blank">poster</a>)'
+        details: 'Poster presentation on Leveraging Language Models and a Common Data Model to Unlock Real-World Evidence from Unstructured Electronic Health Record Data in India (<a href="/assets/pdf/ashoka-centres-expo-2025-poster.pdf" target="_blank">poster</a>)'
 
     Awards:
-      - title: DST-INSPIRE Scholar
+      - title: INSPIRE-SHE Scholar
         awarder: Department of Science and Technology, Government of India
         date: 2019
-        summary: Merit scholarship for science undergraduates (2019-2024)
+        summary: National merit scholarship awarded to top 1% nationally (2019-2024)
 
       - title: Gold Medal, iGEM Jamboree 2022
         awarder: International Genetically Engineered Machine (iGEM) Foundation
@@ -104,8 +106,10 @@ cv:
 
     Skills:
       - name: Machine Learning
-        keywords: "PyTorch, scikit-learn, NumPy, XGBoost, Random Forests, VAEs, latent diffusion"
+        keywords: "XGBoost, VAEs, latent diffusion, flow matching, PyTorch, scikit-learn, NumPy, NER pipelines"
+      - name: Structural Modelling & Docking
+        keywords: "AutoDock Vina, ColabFold/AlphaFold2, structure preparation and energy minimisation (GROMACS), FlowDock, DynamicBind"
       - name: Computational Biology
-        keywords: "Homology-aware data splitting (CD-HIT), protein–ligand docking (DiffDock, FlowDock, DynamicBind), ColabFold, GATK somatic variant calling"
+        keywords: "High-throughput virtual screening, CD-HIT, MMseqs2, homology-aware splitting"
       - name: Data Engineering
-        keywords: "pandas, OMOP CDM, Knowledge graphs, NER pipelines, web scraping"
+        keywords: "Python, Linux/Bash, Git, Docker, HPC (SLURM), OMOP CDM, knowledge graphs, web scraping"
