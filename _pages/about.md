@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Machine learning for protein biology. Applying for 2027 PhD entry.
+subtitle: Machine learning for biomolecular design. Applying for 2027 PhD entry.
 
 profile:
   align: right
